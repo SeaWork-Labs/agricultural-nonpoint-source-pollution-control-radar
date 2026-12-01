@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农业面源污染治理招投标商机雷达"
+display_name_en: "Agricultural Nonpoint Pollution Tender Radar"
+short_description: "农业面源污染调查监测与治理项目快查，核验污染来源、措施规模、监测绩效、运维验收和金额口径"
+description: "查询农业面源污染调查监测、农田径流与退水治理、生态沟渠和缓冲带、人工湿地、化肥农药减量、畜禽养殖污染及明确的养殖尾水治理等项目招中标线索。默认全国近30天第1页，按需核验污染来源、治理区域、监测指标、工程措施、处理规模、设备系统、运维服务、绩效验收和金额口径；区分调查咨询、监测检测、设备采购、工程建设、运营维护及农业服务，不把普通市政污水、工业污染、河湖治理、黑臭水体、高标准农田或一般灌排工程默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $agricultural-nonpoint-source-pollution-control-radar 查询农业面源污染治理招投标商机，默认全国近30天第1页，并按需核验污染来源、治理措施、监测绩效、运维验收和金额口径。"
+examples_zh:
+- "查询云南近30天农业面源污染治理招投标商机，先展示第1页，并按调查监测、农田径流与退水、生态沟渠湿地、化肥农药减量和养殖污染治理分类。"
+- "核验我提供的农业面源污染治理公告，整理污染来源、治理范围、监测点位与指标、工程措施、处理规模、设备系统、运维绩效、验收和价格口径。"
+- "分析农业面源污染治理招中标情况，未指定时间时默认近6个月，区分调查咨询、监测检测、设备采购、工程建设、运营维护和农业服务，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find agricultural nonpoint pollution control tender opportunities in Yunnan from the past 30 days, starting with page one and grouping surveys or monitoring, farmland runoff or drainage, ecological ditches or wetlands, fertilizer or pesticide reduction, and livestock pollution control."
+- "Check my agricultural nonpoint pollution notice for stated pollution sources, control area, monitoring locations and indicators, engineering measures, treatment scale, equipment, operational performance, acceptance, and price basis."
+- "Analyze agricultural nonpoint pollution tenders and awards, defaulting to the past six calendar months when unspecified, separating consulting, monitoring, equipment, construction, operations, and agricultural services while disclosing coverage and amount-comparability limits."
+interface:
+  display_name: "农业面源污染治理招投标商机雷达"
+  short_description: "农业面源污染调查监测与治理项目快查，核验污染来源、措施规模、监测绩效、运维验收和金额口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $agricultural-nonpoint-source-pollution-control-radar 查询农业面源污染治理招投标商机，默认全国近30天第1页，并按需核验污染来源、治理措施、监测绩效、运维验收和金额口径。"
